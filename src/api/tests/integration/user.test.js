@@ -53,13 +53,13 @@ describe('Users API', async () => {
     };
 
     user = {
-      email: 'sousa.dfs@gmail.com',
+      email: 'er.shubhamkrsahu@gmail.com',
       password,
       name: 'Daniel Sousa',
     };
 
     admin = {
-      email: 'sousa.dfs@gmail.com',
+      email: 'er.shubhamkrsahu@gmail.com',
       password,
       name: 'Daniel Sousa',
       role: 'admin',

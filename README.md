@@ -36,7 +36,7 @@ Boilerplate/Generator/Starter Project for building RESTful APIs and microservice
 #### Clone the repo and make it yours:
 
 ```bash
-git clone --depth 1 https://github.com/danielfsousa/express-rest-es2017-boilerplate
+git clone --depth 1 https://github.com/ershubhamkrsahu/express-rest-es2017-boilerplate
 cd express-rest-es2017-boilerplate
 rm -rf .git
 ```
@@ -161,4 +161,4 @@ yarn deploy
 
 ## License
 
-[MIT License](README.md) - [Daniel Sousa](https://github.com/danielfsousa)
+[MIT License](README.md) - [ershubhamkrsahu](https://github.com/ershubhamkrsahu)

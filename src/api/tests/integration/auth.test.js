@@ -38,7 +38,7 @@ describe('Authentication API', () => {
     };
 
     user = {
-      email: 'sousa.dfs@gmail.com',
+      email: 'er.shubhamkrsahu@gmail.com',
       password: '123456',
       name: 'Daniel Sousa',
     };
